@@ -12,6 +12,8 @@ I build AI applications that connect LLMs to real workflows, from multilingual a
 | **Document-grounded support and lead qualification** | Built a RAG backend with ChromaDB, metadata filtering, cross-encoder reranking, and parent-document retrieval. Added Google Drive sync that skips unchanged documents using content hashes. |
 | **Dental screening and campaign APIs** | Developed Django REST APIs for three-angle image uploads, YOLO inference, and outbound call campaigns. Used Celery and Redis to schedule calls and handle retries. |
 
+Explore my [public machine learning notebooks](https://github.com/Yash-Zinzuvadia/Adv-Machine-Learning-Projects) for examples of image classification and recommender systems.
+
 ## Research
 
 - [Visual Intelligence in Neuro-Oncology — Effective Brain Tumor Detection through Optimized Convolutional Neural Networks](https://doi.org/10.62762/TSCC.2024.964451)
