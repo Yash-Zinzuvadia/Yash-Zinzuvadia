@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title desc">
+  <title id="title">Yash Zinzuvadia</title>
+  <desc id="desc">Generative AI engineer building voice agents, RAG systems, and Python backends.</desc>
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#0b1328"/>
+      <stop offset="1" stop-color="#171537"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#7754fa" stop-opacity=".29"/>
+      <stop offset="1" stop-color="#7754fa" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent">
+      <stop stop-color="#55efd4"/>
+      <stop offset=".55" stop-color="#7db6ff"/>
+      <stop offset="1" stop-color="#c096ff"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#b1a7ff" stroke-opacity=".10"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="998" height="248" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .signal { animation: travel 4s linear 2; }
+    .signal-late { animation-delay: .65s; }
+    @keyframes travel { to { stroke-dashoffset: -120; } }
+    @media (prefers-reduced-motion: reduce) {
+      .signal { animation: none; }
+    }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="250" fill="url(#background)"/>
+    <ellipse cx="818" cy="115" rx="350" ry="205" fill="url(#glow)"/>
+    <path d="M630 0H1000V250H630Z" fill="url(#grid)"/>
+    <g fill="none" stroke="#7d91cd" stroke-width="2" stroke-opacity=".44">
+      <path d="M687 63H741Q754 63 763 74L786 101"/>
+      <path d="M667 125H765"/>
+      <path d="M687 187H741Q754 187 763 176L786 149"/>
+      <path d="M841 101L864 74Q873 63 886 63H928"/>
+      <path d="M861 125H949"/>
+      <path d="M841 149L864 176Q873 187 886 187H928"/>
+    </g>
+    <g fill="none" stroke="url(#accent)" stroke-width="3" stroke-dasharray="13 107" stroke-linecap="round">
+      <path class="signal" d="M687 63H741Q754 63 763 74L786 101"/>
+      <path class="signal signal-late" d="M667 125H765"/>
+      <path class="signal signal-late" d="M841 149L864 176Q873 187 886 187H928"/>
+      <path class="signal" d="M861 125H949"/>
+    </g>
+    <g fill="#101831" stroke-width="2">
+      <circle cx="687" cy="63" r="6" stroke="#53ead2"/>
+      <circle cx="667" cy="125" r="7" stroke="#91baff"/>
+      <circle cx="687" cy="187" r="6" stroke="#c096ff"/>
+      <circle cx="928" cy="63" r="6" stroke="#c096ff"/>
+      <circle cx="949" cy="125" r="7" stroke="#76b6ff"/>
+      <circle cx="928" cy="187" r="6" stroke="#53ead2"/>
+      <rect x="776" y="88" width="74" height="74" rx="19" transform="rotate(45 813 125)" stroke="url(#accent)"/>
+    </g>
+    <path d="M789 125h11l6-11 8 23 7-18 5 6h11" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M53 65H127" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
+    <g font-family="Segoe UI, Arial, sans-serif">
+      <text x="49" y="128" fill="#f4f7ff" font-size="65" font-weight="700">Yash Zinzuvadia</text>
+      <text x="52" y="173" fill="#91efdF" font-size="29" font-weight="600">Generative AI Engineer</text>
+      <text x="53" y="209" fill="#ccd5f4" font-size="22">Voice agents  ·  RAG  ·  Python backends</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="998" height="248" rx="22" fill="none" stroke="#756fbe" stroke-opacity=".55"/>
+</svg>
