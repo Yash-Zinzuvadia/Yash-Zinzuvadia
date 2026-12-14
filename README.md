@@ -1,7 +1,7 @@
 ![Yash Zinzuvadia | Generative AI Engineer | Voice agents, RAG, and Python backends](./assets/profile-banner.svg)
 
 [![GitHub repositories](https://img.shields.io/badge/Repositories-24345b?style=flat-square&logo=github&logoColor=white)](https://github.com/Yash-Zinzuvadia?tab=repositories)
-[![Public GitHub activity](https://img.shields.io/badge/Activity-58428a?style=flat-square&logo=github&logoColor=white)](https://github.com/Yash-Zinzuvadia?tab=overview)
+[![Public GitHub activity](https://img.shields.io/badge/Activity-58428a?style=flat-square&logo=github&logoColor=white)](https://github.com/Yash-Zinzuvadia#js-contribution-activity)
 
 I build AI applications that connect LLMs to real workflows, from multilingual appointment calls to document-grounded support. My background is in Python backend development with Django and Django REST Framework.
 
